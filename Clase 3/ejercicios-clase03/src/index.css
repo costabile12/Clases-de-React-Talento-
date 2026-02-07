@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+.boton-iluminado:active {
+  filter: drop-shadow(0 0 12px white);
+  transition: filter 0.2s;
+}

@@ -1,0 +1,38 @@
+main {
+    display: flex;
+    flex-direction: column;
+    place-items: center;
+    max-width: 800px;
+    margin: 0 auto;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+section img {
+    max-width: 320px;
+    height: auto;
+    border-radius: 12px;
+}
+
+.containerFactImg {
+    
+    box-shadow: 0 5px 8px;
+    padding: 10px 15px;
+    border-radius: 16px;
+    background-color:beige;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.contenedorGrid {
+    
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin: 1rem 2rem;
+}

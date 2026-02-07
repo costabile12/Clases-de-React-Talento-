@@ -1,0 +1,11 @@
+.contenedor {
+    text-align: center;
+    margin: 40px auto 60px auto;
+    background-color: tan;
+    color: beige;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 46px;
+}

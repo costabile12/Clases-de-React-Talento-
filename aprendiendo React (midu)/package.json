@@ -1,0 +1,13 @@
+{
+  "devDependencies": {
+    "standard": "^17.1.2",
+    "vitest": "^4.0.16"
+  },
+  "eslintConfig": {
+    "extends": "./node_modules/standardeslintrc.json"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "5.1.2",
+    "react": "^19.2.3"
+  }
+}

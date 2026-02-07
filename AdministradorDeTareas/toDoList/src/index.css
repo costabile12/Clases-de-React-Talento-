@@ -1,0 +1,7 @@
+@import "tailwindcss";
+/* Google Font */
+@import url("https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap");
+
+:root {
+  --title-font:"Patrick Hand", cursive;
+}

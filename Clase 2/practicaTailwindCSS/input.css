@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+
+@plugin "@midudev/tailwind-animations";
+
+@font-face {
+    font-family: 'Inter';
+    src: url("./assets/fonts/inter.woff2") format("woff2");
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: swap;
+}
+
+
+/* En theme creo mis propias variables */
+@theme {
+    /* Colores */
+    --color-primary: #09f;
+    --color-primary-light: #ceecff;
+    --color-primary-dark: rgb(0,22,83);
+
+    /* Breakpoints*/
+    --breakpoint-xs:350px;
+
+    /* Fuente */
+    --font-sans: 'Inter', 'system-ui', 'sans-serif';
+} 
+
+
+.social-button {
+    /* con apply puedo utilizar las clases de tailwind y aplicarlas a una clase */
+    @apply p-2 size-10 xs:size-12 flex items-center justify-center rounded-full hover:scale-110 transition-transform
+
+}
